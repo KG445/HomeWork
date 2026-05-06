@@ -1,0 +1,31 @@
+﻿==========================================
+  SYSTEM HEALTH REPORT - 2026-05-06
+==========================================
+
+[SYSTEM]
+  Computer : DESKTOP-5P7KKTU
+  User     : Admin
+  OS       : Microsoft Windows 11 Pro Build 26200
+  Uptime   : 0 days, 5 hours
+
+[CPU]
+  Name     : Intel(R) Core(TM) i5-14500
+  Cores    : 14
+  Usage    : 7.9%
+
+[RAM]
+  Total    : 15.69 GB
+  Used     : 11.21 GB
+  Free     : 4.48 GB
+
+[DISK]
+  C: | Size: 473.69 GB | Free: 118.46 GB | Used: 75%
+  D: | Size: 476.94 GB | Free: 443.52 GB | Used: 7%
+
+[TOP 5 PROCESS BY RAM]
+  1. Memory Compression | RAM: 1209.15 MB | PID: 3208
+  2. ServiceShell  | RAM:  930.93 MB | PID: 20308
+  3. SupportAssistAgent | RAM:  379.98 MB | PID: 22980
+  4. MsMpEng       | RAM:  368.09 MB | PID: 4816
+  5. chrome        | RAM:  351.27 MB | PID: 22876
+==========================================

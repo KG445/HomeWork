@@ -1,0 +1,48 @@
+﻿[15:29:10] [WARN] Process 'Memory Compression' RAM: 1152.7 MB (threshold: 500 MB)
+[15:29:10] [WARN] Process 'ServiceShell' RAM: 930.9 MB (threshold: 500 MB)
+[15:29:10] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:29:16] [WARN] Process 'Memory Compression' RAM: 1204.4 MB (threshold: 500 MB)
+[15:29:16] [WARN] Process 'ServiceShell' RAM: 930.9 MB (threshold: 500 MB)
+[15:29:16] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:29:22] [WARN] Process 'Memory Compression' RAM: 1204.3 MB (threshold: 500 MB)
+[15:29:22] [WARN] Process 'ServiceShell' RAM: 930.9 MB (threshold: 500 MB)
+[15:29:22] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:29:28] [WARN] Process 'Memory Compression' RAM: 1204.3 MB (threshold: 500 MB)
+[15:29:28] [WARN] Process 'ServiceShell' RAM: 930.9 MB (threshold: 500 MB)
+[15:29:28] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:29:34] [WARN] Process 'Memory Compression' RAM: 1204.3 MB (threshold: 500 MB)
+[15:29:34] [WARN] Process 'ServiceShell' RAM: 930.9 MB (threshold: 500 MB)
+[15:29:34] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:29:41] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:29:41] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:29:41] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:29:47] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:29:47] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:29:47] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:29:53] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:29:53] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:29:53] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:29:59] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:29:59] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:29:59] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:30:05] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:30:05] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:30:05] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:30:11] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:30:11] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:30:11] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:30:17] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:30:17] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:30:17] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:30:23] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:30:23] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:30:23] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:30:29] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:30:29] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:30:29] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:30:35] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:30:35] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:30:35] [CRIT] Service 'wuauserv' is currently STOPPED
+[15:30:41] [WARN] Process 'Memory Compression' RAM: 1204 MB (threshold: 500 MB)
+[15:30:41] [WARN] Process 'ServiceShell' RAM: 931 MB (threshold: 500 MB)
+[15:30:41] [CRIT] Service 'wuauserv' is currently STOPPED
